@@ -1,0 +1,10 @@
+C:\Users\alexa\Desktop\C#\MusicNotesLab3\MusicConsoleApp\bin\Debug\MusicConsoleApp.exe.config
+C:\Users\alexa\Desktop\C#\MusicNotesLab3\MusicConsoleApp\bin\Debug\MusicConsoleApp.exe
+C:\Users\alexa\Desktop\C#\MusicNotesLab3\MusicConsoleApp\bin\Debug\MusicConsoleApp.pdb
+C:\Users\alexa\Desktop\C#\MusicNotesLab3\MusicConsoleApp\bin\Debug\MusicLibrary.dll
+C:\Users\alexa\Desktop\C#\MusicNotesLab3\MusicConsoleApp\bin\Debug\MusicLibrary.pdb
+C:\Users\alexa\Desktop\C#\MusicNotesLab3\MusicConsoleApp\obj\Debug\MusicConsoleApp.csproj.AssemblyReference.cache
+C:\Users\alexa\Desktop\C#\MusicNotesLab3\MusicConsoleApp\obj\Debug\MusicConsoleApp.csproj.CoreCompileInputs.cache
+C:\Users\alexa\Desktop\C#\MusicNotesLab3\MusicConsoleApp\obj\Debug\MusicCon.5DD5B7E3.Up2Date
+C:\Users\alexa\Desktop\C#\MusicNotesLab3\MusicConsoleApp\obj\Debug\MusicConsoleApp.exe
+C:\Users\alexa\Desktop\C#\MusicNotesLab3\MusicConsoleApp\obj\Debug\MusicConsoleApp.pdb

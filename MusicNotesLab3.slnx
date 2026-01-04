@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="MusicConsoleApp/MusicConsoleApp.csproj" />
+  <Project Path="MusicLibrary.Tests/MusicLibrary.Tests.csproj" />
+  <Project Path="MusicLibrary/MusicLibrary.csproj" />
+</Solution>
